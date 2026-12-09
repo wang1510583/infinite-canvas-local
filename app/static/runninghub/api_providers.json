@@ -1,0 +1,98 @@
+[
+  {
+    "id": "runninghub",
+    "name": "RunningHub",
+    "base_url": "https://www.runninghub.ai",
+    "protocol": "runninghub",
+    "image_generation_endpoint": "",
+    "image_edit_endpoint": "",
+    "enabled": true,
+    "primary": false,
+    "image_models": [],
+    "chat_models": [],
+    "video_models": [],
+    "model_protocols": {},
+    "ms_loras": [],
+    "ms_defaults_version": 0,
+    "rh_apps": [
+      {
+        "id": "2058517022748798977",
+        "title": "2511-风格迁移",
+        "note": "",
+        "thumbnail": "",
+        "enabled": true,
+        "fields": [
+          {
+            "id": "100::image",
+            "nodeId": "100",
+            "fieldName": "image",
+            "fieldValue": "pasted/57ef7dc980b6446bca366caaf3f94eb12b22b23f78aa30e294b39cabd7d0187b.png",
+            "fieldType": "IMAGE",
+            "label": "image",
+            "enabled": true,
+            "sourceFromUpstream": true,
+            "group": "AI 应用参数",
+            "note": "image",
+            "options": [],
+            "random_enabled": false,
+            "min": "",
+            "max": "",
+            "step": "",
+            "imageOrder": 0,
+            "required": false
+          },
+          {
+            "id": "112::image",
+            "nodeId": "112",
+            "fieldName": "image",
+            "fieldValue": "8cff63ee4b3e0285ca85ab90a52e26746df84ed0dec0be9d76c679cbb62a247d.png",
+            "fieldType": "IMAGE",
+            "label": "image",
+            "enabled": true,
+            "sourceFromUpstream": true,
+            "group": "AI 应用参数",
+            "note": "image",
+            "options": [],
+            "random_enabled": false,
+            "min": "",
+            "max": "",
+            "step": "",
+            "imageOrder": 0,
+            "required": false
+          },
+          {
+            "id": "14::seed",
+            "nodeId": "14",
+            "fieldName": "seed",
+            "fieldValue": "3250470112",
+            "fieldType": "INT",
+            "label": "seed",
+            "enabled": true,
+            "sourceFromUpstream": true,
+            "group": "AI 应用参数",
+            "note": "seed",
+            "options": [],
+            "random_enabled": true,
+            "min": "1",
+            "max": "4294967295",
+            "step": "1",
+            "imageOrder": 0,
+            "required": false
+          }
+        ],
+        "appId": "2058517022748798977"
+      },
+      {
+        "id": "1997622492837646338",
+        "title": "2511-光线迁移",
+        "note": "",
+        "thumbnail": "",
+        "enabled": true,
+        "appId": "1997622492837646338"
+      }
+    ],
+    "rh_workflows": [],
+    "volcengine_project_name": "",
+    "volcengine_region": ""
+  }
+]
